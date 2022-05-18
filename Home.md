@@ -1,2 +1,2 @@
 Welcome to the appveyor-test wiki!
-test
+test2
